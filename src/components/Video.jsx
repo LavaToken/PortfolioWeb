@@ -6,7 +6,7 @@ const videos = [
     heading: 'Latest clip.',
     subtitle: 'Not everything I make is code.',
     caption: 'Recent trip to Boston',
-    src: 'https://www.youtube.com/embed/yl2KasLIMqk',
+    src: 'https://www.youtube.com/embed/z_n16fMXx4E',
     title: 'Latest creative piece — Boston',
     flip: false,
   },

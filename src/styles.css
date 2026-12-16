@@ -702,6 +702,13 @@ main { padding-top: var(--strip-h); }
   display: block;
   filter: grayscale(0.08) contrast(1.04);
 }
+.project-row__image--icon {
+  background: transparent;
+}
+.project-row__image--icon img {
+  object-fit: contain;
+  filter: none;
+}
 
 @media (max-width: 768px) {
   .project-row__panel-inner {

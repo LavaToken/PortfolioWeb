@@ -4,6 +4,19 @@ import GhostNumber from './GhostNumber'
 
 const projects = [
   {
+    title: 'flow',
+    year: '2026',
+    category: 'Desktop · Local-first',
+    description:
+      "A local-first desktop app for capturing a thought with a global hotkey and sorting it later into a title, a domain, and a due date. Notes stay in a local SQLite file — the raw note is saved first and never rewritten — and the only network calls are to the language model the user configures, plus a check for app updates. The shell is Tauri and Rust, with a React interface, and models can be any OpenAI-compatible endpoint, Anthropic, or Apple's on-device model on macOS.",
+    image: '/assets/flow.png',
+    icon: true,
+    techTags: ['Rust', 'Tauri', 'React', 'TypeScript', 'SQLite'],
+    links: [
+      { url: 'https://github.com/LavaToken/flow', label: 'Source' },
+    ],
+  },
+  {
     title: 'ClimateAware',
     year: '2025',
     category: 'Hackathon · Climate',
@@ -50,18 +63,6 @@ const projects = [
     techTags: ['React', 'Node.js', 'Express', 'GPT', 'Claude', 'Grok'],
     links: [
       { url: 'PLACEHOLDER', label: 'Source' },
-    ],
-  },
-  {
-    title: 'FE12 Dashboard',
-    year: '2025',
-    category: 'Embedded · Formula SAE',
-    description:
-      'Worked with the Formula Racing @ UC Davis team to develop the driver dashboard interface for the 2025 FE12 model. Including in-cockpit games (Tetris, Flappy Bird) for driver entertainment.',
-    image: '/assets/frucdCarImg.png',
-    techTags: ['C', 'STM32', 'STM32CubeIDE'],
-    links: [
-      { url: 'https://fsae.ucdavis.edu/', label: 'Team Site' },
     ],
   },
 ]
@@ -140,13 +141,15 @@ function Projects() {
                         </div>
                       )}
                     </div>
-                    <div className="project-row__image">
-                      <img
-                        src={project.image}
-                        alt={`${project.title} preview`}
-                        loading="lazy"
-                      />
-                    </div>
+                    {project.image && (
+                      <div className={`project-row__image${project.icon ? ' project-row__image--icon' : ''}`}>
+                        <img
+                          src={project.image}
+                          alt={`${project.title} preview`}
+                          loading="lazy"
+                        />
+                      </div>
+                    )}
                   </div>
                 </div>
               </article>

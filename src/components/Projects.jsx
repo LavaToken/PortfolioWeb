@@ -23,6 +23,7 @@ const projects = [
     description:
       "A website built at HackDavis 2025 for homeowners that tracks current and historical climate, disaster, and geographical data for any location and generates a detailed report on danger levels and preventative measures. Uses the OpenAI API for narrative reports. (API calls are currently inactive due to costs.)",
     image: '/assets/ClimateAwareImg.png',
+    icon: true,
     techTags: ['TypeScript', 'React', 'Firebase', 'OpenAI', 'Earth Engine'],
     links: [
       { url: 'https://hackdavis-2025.web.app/', label: 'Live' },
@@ -36,6 +37,7 @@ const projects = [
     description:
       "A Chrome extension built at Imbue's Punk Software Hackathon, that scores any webpage's privacy footprint by detecting third-party trackers, fingerprinting scripts, and cookies in real time. Runs entirely client-side with a hand-curated tracker dataset and a transparent, itemized scoring breakdown.",
     image: '/assets/trackerledger.png',
+    icon: true,
     techTags: ['JavaScript', 'Chrome Extension', 'Manifest V3', 'Service Workers'],
     links: [
       { url: 'https://github.com/LavaToken/tracker-ledger', label: 'Source' },
@@ -48,6 +50,7 @@ const projects = [
     description:
       "A social app for coordinating spontaneous hangouts with friends — group creation, live location sharing, and AI-suggested activities based on group preferences. Built to explore how lightweight social friction (or the lack of it) affects whether plans actually happen.",
     image: '/assets/beaqLogo.png',
+    icon: true,
     techTags: ['TypeScript', 'React Native', 'Firebase', 'OpenAI', 'UI/UX'],
     links: [
       { url: 'https://github.com/LavaToken/FriendTracker', label: 'Source' },
